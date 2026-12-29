@@ -41,6 +41,10 @@ Deleted items go to `.trash` inside the notes folder.
 
 ## Tests
 
-    python3 -m venv ~/.venvs/scrib
-    ~/.venvs/scrib/bin/pip install -e .
-    ~/.venvs/scrib/bin/python -m unittest discover tests -v
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run:
+
+    uv sync
+    uv run python -m unittest discover tests -v
+
+The `.python-version` file selects Python 3.13 for uv; `pyproject.toml`
+allows Python 3.11 or newer.
